@@ -64,7 +64,8 @@ p{margin:0 0 14px;max-width:62ch}
 /* work grid */
 .sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 24px;margin-bottom:36px;padding-bottom:16px;border-bottom:1px solid var(--rule)}
 .sec-h p{margin:0;color:var(--mute)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.clip:first-child .play{background:var(--hot);border-color:var(--hot)}
 .clip{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;cursor:pointer;border:1px solid var(--rule);transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s}
 .clip:hover{transform:translateY(-6px);border-color:var(--hot)}
 .clip video{width:100%;height:100%;object-fit:cover;display:block}
@@ -102,7 +103,7 @@ dialog{border:0;padding:0;background:transparent;max-width:min(92vw,420px);width
 dialog::backdrop{background:rgba(0,0,0,.88)}
 dialog video{width:100%;max-height:86svh;border-radius:16px;display:block;background:#000}
 dialog button{position:absolute;top:-44px;right:0;background:none;border:1px solid #fff;color:#fff;font:700 14px Archivo,sans-serif;padding:6px 14px;cursor:pointer;border-radius:20px}
-@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc div:nth-child(3){border-left:0}.svc div:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .clip:first-child{grid-column:1/-1;width:min(100%,360px);justify-self:center}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc div:nth-child(3){border-left:0}.svc div:nth-child(n+3){border-top:1px solid var(--rule)}}
 @media(max-width:860px){.hero,.how,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero{min-height:0;padding-block:24px}.stack{height:440px;max-width:420px}.tl .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.tl .stat:nth-child(3){border-left:0}.tl .stat:nth-child(n+3){border-top:1px solid var(--rule)}}
 @media(max-width:540px){.svc{grid-template-columns:minmax(0,1fr)}.svc div{border-left:0!important;border-top:1px solid var(--rule)}.svc div:first-child{border-top:0}.grid{gap:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
@@ -111,7 +112,7 @@ dialog button{position:absolute;top:-44px;right:0;background:none;border:1px sol
 <body>
 <nav>
  <a class="me" href="#top"><img src="../me.jpg" alt="">Rami Fayad</a>
- <div class="links"><a href="#work"><i class="rec"></i>Work</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="../">Developer site</a></div>
+ <div class="links"><a href="#work"><i class="rec"></i>Work</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="https://instagram.com/motionbyrami" target="_blank" rel="noopener">Instagram</a><a href="../">Developer site</a></div>
 </nav>
 
 <header class="band" id="top" style="padding-block:0">
@@ -120,11 +121,11 @@ dialog button{position:absolute;top:-44px;right:0;background:none;border:1px sol
    <div class="hi"><img src="../me.jpg" alt="Rami Fayad"><span><b>Rami Fayad</b>Available for freelance and part-time remote work</span></div>
    <h1>Edits that stop the <em>scroll.</em></h1>
    <p class="lead">Video editor and motion designer since 2022, with 15+ clients. I cut short-form videos, build motion graphics in After Effects, and handle colour and sound, so your content is ready to post.</p>
-   <div class="btns"><a class="btn pri" href="#work">Watch my work ↓</a><a class="btn" href="Rami_Fayad_Video_Editor_CV.pdf" download>Download CV</a></div>
+   <div class="btns"><a class="btn pri" href="#work">Watch my work ↓</a><a class="btn" href="https://ig.me/m/motionbyrami" target="_blank" rel="noopener">DM on Instagram</a><a class="btn" href="Rami_Fayad_Video_Editor_CV.pdf" download>Download CV</a></div>
   </div>
   <div class="stack" aria-hidden="true">
    <div class="phone a"><video src="media/reel3.mp4" poster="media/reel3.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
-   <div class="phone b"><video src="media/reel1.mp4" poster="media/reel1.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+   <div class="phone b"><video src="media/reel5.mp4" poster="media/reel5.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
   </div>
  </div>
 </header>
@@ -143,7 +144,8 @@ dialog button{position:absolute;top:-44px;right:0;background:none;border:1px sol
  <div class="wrap">
   <div class="sec-h rv"><h2>Selected <em>edits</em></h2><p>Hover to preview, tap to watch with sound.</p></div>
   <div class="grid">
-   <figure class="clip rv" style="margin:0" data-src="media/reel1.mp4"><video src="media/reel1.mp4" poster="media/reel1.jpg" muted loop playsinline preload="none"></video><span class="play">▶ Sound on</span><figcaption class="cap"><b>Kinetic type and icons</b><span>Motion graphics · After Effects</span></figcaption></figure>
+   <figure class="clip rv" style="margin:0" data-src="media/reel5.mp4"><video src="media/reel5.mp4" poster="media/reel5.jpg" muted loop playsinline preload="none"></video><span class="play">▶ Sound on</span><figcaption class="cap"><b>Ondo · concept ad</b><span>Product motion · sound design</span></figcaption></figure>
+   <figure class="clip rv" style="margin:0;transition-delay:.04s" data-src="media/reel1.mp4"><video src="media/reel1.mp4" poster="media/reel1.jpg" muted loop playsinline preload="none"></video><span class="play">▶ Sound on</span><figcaption class="cap"><b>Kinetic type and icons</b><span>Motion graphics · After Effects</span></figcaption></figure>
    <figure class="clip rv" style="margin:0;transition-delay:.08s" data-src="media/reel2.mp4"><video src="media/reel2.mp4" poster="media/reel2.jpg" muted loop playsinline preload="none"></video><span class="play">▶ Sound on</span><figcaption class="cap"><b>Text-driven story</b><span>Typography · pacing</span></figcaption></figure>
    <figure class="clip rv" style="margin:0;transition-delay:.16s" data-src="media/reel3.mp4"><video src="media/reel3.mp4" poster="media/reel3.jpg" muted loop playsinline preload="none"></video><span class="play">▶ Sound on</span><figcaption class="cap"><b>"Editing is mind control"</b><span>Collage animation</span></figcaption></figure>
    <figure class="clip rv" style="margin:0;transition-delay:.24s" data-src="media/reel4.mp4"><video src="media/reel4.mp4" poster="media/reel4.jpg" muted loop playsinline preload="none"></video><span class="play">▶ Sound on</span><figcaption class="cap"><b>Character motion</b><span>Animation · sound design</span></figcaption></figure>
@@ -187,7 +189,7 @@ dialog button{position:absolute;top:-44px;right:0;background:none;border:1px sol
    <p>Freelance projects, monthly content retainers or part-time remote roles.</p>
    <a class="mail" href="mailto:motionbyrami@gmail.com">motionbyrami@gmail.com</a>
   </div>
-  <div class="btns rv"><a class="btn" href="Rami_Fayad_Video_Editor_CV.pdf" download>Download CV</a></div>
+  <div class="btns rv"><a class="btn" href="https://ig.me/m/motionbyrami" target="_blank" rel="noopener">DM on Instagram</a><a class="btn" href="Rami_Fayad_Video_Editor_CV.pdf" download>Download CV</a></div>
  </div>
 </section>
 <footer><span>Rami Fayad · Mount Lebanon</span><span>Also a developer: <a href="../">rami14214.github.io</a></span></footer>
